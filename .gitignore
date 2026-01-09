@@ -4,3 +4,6 @@ src/generated
 .pnpm-store
 .DS_Store
 coverage
+
+# direnv
+.direnv/
